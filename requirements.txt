@@ -1,0 +1,11 @@
+aiogram==3.13.1
+aiohttp==3.9.5
+aiosqlite==0.20.0
+python-dotenv==1.0.0
+sqlalchemy==2.0.35
+loguru==0.7.2
+openpyxl==3.1.2
+qrcode[pil]==7.4.2
+cachetools==5.3.3
+greenlet==3.0.3
+asyncpg==0.29.0
